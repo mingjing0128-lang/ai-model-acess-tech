@@ -1,0 +1,8 @@
+# 编译产物（仅顶层 build 目录）
+/build/
+*.o
+*.a
+*.so
+*.db
+CMakeCache.txt
+cmake-build-*/
